@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+.header .logo img {
+    height: 50px;
+}
+
+.search input {
+    padding: 5px;
+}
+
+.search button {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.cart a {
+    color: #FF3399;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cart a:hover {
+    background-color: yellow;
+    color: red;
+    padding: 2px 5px;
+}
+
+/* MENU */
+.menu {
+    background-color: black;
+}
+
+.menu-level1 {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+
+.menu-level1 li {
+    position: relative;
+}
+
+.menu-level1 a {
+    display: block;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu-level1 a:hover {
+    background-color: #FF3399;
+}
+
+/* MENU CẤP 2 */
+.menu-level2 {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    background-color: white;
+    width: 200px;
+    border: 1px solid black;
+}
+
+.menu-level2 a {
+    color: black;
+    padding: 10px;
+    display: block;
+}
+
+.menu-level1 li.has-submenu:hover .menu-level2 {
+    display: block;
+}
+
+/* CONTENT */
+.content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.product {
+    background-color: #003366;
+    width: 250px;
+    margin: 10px;
+    text-align: center;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.product:hover {
+    background-color: #FFFF66;
+    color: red;
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+}
+
+.info {
+    padding: 10px;
+}
+
+.price-sale {
+    font-weight: bold;
+    color: white;
+}
+
+.price-old {
+    text-decoration: line-through;
+    color: red;
+    margin-left: 5px;
+}
